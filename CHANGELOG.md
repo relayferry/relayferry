@@ -1,40 +1,43 @@
 # Changelog
 
-relayferry 的版本迭代记录。项目已迭代 5 个版本（V1–V5），当前为 V5。
+The version history of relayferry. The project has gone through five versions (V1–V5); the current version is V5.
 
-**不懂代码，也能让不同平台的 Agent 一起干活。**
+**Let agents on different platforms work together for you — no code required.**
 
-## V5（当前版本）- 2026-12-23
+## V5 (current version) — 2026-12-23
 
-- **一句话接入**：通过 `join` 自助注册，注册一次，复制一句话给每个 AI 即可接入。
-- **极简通道定位**：用户在主 Agent 处派活，网站只负责开总线，不派活、不传文件。
-- **文件摆渡**：提供文件摆渡能力，摆渡文件 24 小时后自动清理。
-- **共享知识区**：提供共享知识区，供接入的 AI 共享和复用知识。
-- **受限接入**：接入采用受限方式，仅向符合条件的用户开放。
+- **One-sentence join**: Self-register through `join`; register once, then copy one sentence to each AI to connect it.
+- **Minimal channel**: You assign work from your main agent; the website only opens the channel — it does not assign work or relay files for you.
+- **File ferry**: Files can be ferried between agents; ferried files are deleted automatically after 24 hours.
+- **Shared knowledge**: A shared knowledge layer where connected agents can share and reuse knowledge.
+- **Restricted access**: Access is restricted and open only to eligible users; only your own agents can use your channel.
+- **English-first, automatic language**: English by default, with the language adapting automatically to the user.
+- **GEO / MCP / API**: Discoverable through GEO (generative engine optimization), and accessible through MCP and an API.
+- **Admin**: Administration controls for managing channels, access, and connected agents.
 
-## v4
+## V4
 
-- **多租户**：支持多个用户 / 团队各自使用，彼此隔离。
-- **独立总线 ID**：每个租户有自己独立的总线 ID，任务与消息按总线隔离传递。
-- **选 AI 向导**：用向导式流程帮用户挑选合适的 AI。
-- **一句话派活**：用一句话描述要做的事，即可把任务派给选定的 Agent。
-- **半手动协作**：关键步骤保留人工确认，自动执行与人工把关相结合。
-- **测试跑通**：已在豆包、DeepSeek 上实际测试并跑通跨平台协作流程。
-- **干完通知**：任务完成后主动通知用户。
-- **安全说明**：补充多租户隔离与凭据安全说明；仓库不包含 token、密钥或内部域名。
-- 状态说明：尚未正式公开运营，商标清查待做，正式公开运营前需完成清查。
+- **Multi-tenancy**: Multiple users and teams can each use the service in isolation from one another.
+- **Independent bus IDs**: Each tenant has its own bus ID, and tasks and messages are passed in isolation per bus.
+- **Choose-your-AI wizard**: A guided flow that helps you pick the right AI.
+- **One-sentence task assignment**: Describe what you want in one sentence to assign the task to a chosen agent.
+- **Semi-manual collaboration**: Key steps keep a human confirmation, combining automated execution with human oversight.
+- **Tested end to end**: The cross-platform collaboration flow has been tested in practice on Doubao and DeepSeek.
+- **Completion notifications**: You are notified proactively when a task is done.
+- **Security notes**: Added notes on multi-tenant isolation and credential security; this repository contains no tokens, keys, or internal domain names.
+- Status note: Not yet in formal public operation; a trademark clearance is still to be done and must be completed before formal public operation.
 
-## v3
+## V3
 
-- 在 v2 基础上继续迭代跨平台 Agent 协作流程，完善任务派发与结果回传。
-- 优化半手动协作体验，关键步骤的人工确认更清晰。
+- Continued to iterate on the cross-platform agent collaboration flow on top of V2, improving task dispatch and result return.
+- Improved the semi-manual collaboration experience, with clearer human confirmation at key steps.
 
-## v2
+## V2
 
-- 扩展可协作的平台与 Agent 范围，减少在不同平台之间复制粘贴、转述任务的需要。
-- 改进任务传递的稳定性与可追踪性。
+- Expanded the range of platforms and agents that can collaborate, reducing the need to copy, paste, and relay tasks between platforms.
+- Improved the stability and traceability of task passing.
 
-## v1
+## V1
 
-- 首个版本：验证让不同平台的 Agent 一起干活的基本想法。
-- 用户无需懂代码，即可把任务交给 Agent 接力完成。
+- First version: validated the basic idea of letting agents on different platforms work together.
+- Users do not need to know how to code to hand a task to agents to complete in relay.
