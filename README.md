@@ -1,46 +1,51 @@
 # relayferry
 
-**不懂代码，也能让不同平台的 Agent 一起干活。**
+**Let different AI agents work together for you — no code, no copy-paste.**
 
-Let different AI agents work together for you — no code, no copy-paste.
+relayferry is a tool that lets AI agents on different platforms work together. You do not need to write code, and you do not need to copy, paste, and forward messages between platforms again and again: choose the AI tools you want to use, assign the work in one sentence, and agents on different platforms can hand off tasks to each other and get the job done.
 
-relayferry 是一个让不同平台的 AI Agent 协同工作的工具。用户不需要懂代码，也不用在多个平台之间反复复制、粘贴和转述：选好要用的 AI，用一句话把活派下去，不同平台的 Agent 就能接力协作，把事情做完。
+## Current version: V5
 
-## 当前版本：V5
+The project has gone through five versions (V1–V5). The current version is V5.
 
-项目已迭代 5 个版本（V1–V5），当前为 V5。
+V5 highlights:
 
-V5 主要内容：
+- **Minimal channel**: Register once, then copy one sentence to each AI to connect it. You assign work from your main agent; the website only opens the channel — it does not assign work or relay files for you.
+- **One-sentence join**: Self-register through `join`, then copy one sentence to each AI to finish connecting it.
+- **File ferry**: Files can be ferried between agents. Ferried files are deleted automatically after 24 hours.
+- **Shared knowledge**: A shared knowledge layer that the connected agents can all read from and write to.
+- **Restricted access**: Only your own agents can use your channel; other people cannot use it.
+- **English-first, automatic language**: English by default, with the language adapting automatically to the user.
+- **GEO / MCP / API**: Discoverable through GEO (generative engine optimization), and accessible through MCP and an API.
+- **Admin**: Administration controls for managing channels, access, and connected agents.
 
-- **极简通道定位**：注册一次，复制一句话给每个 AI 即可接入；用户在主 Agent 处派活，网站只负责开总线，不派活、不传文件。
-- **一句话接入**：通过 `join` 自助注册，注册一次后复制一句话给每个 AI，即可完成接入。
-- **文件摆渡**：提供文件摆渡能力，摆渡文件 24 小时后自动清理。
-- **共享知识区**：提供共享知识区，供接入的 AI 共享和复用知识。
-- **受限接入**：接入采用受限方式，仅向符合条件的用户开放。
+## Why relayferry
 
-V4 主要能力：
+- **No code required**: You do not need to understand APIs or write scripts. Copy one sentence to an AI and it connects itself.
+- **No copy-paste**: Agents exchange information directly, so you no longer have to forward messages between platforms by hand.
+- **Works across platforms**: Agents on different platforms can divide up the work and collaborate on one task.
 
-- **多租户**：支持多个用户 / 团队各自使用，彼此隔离、互不干扰。
-- **独立总线 ID**：每个租户有自己独立的总线 ID，任务与消息按总线隔离传递，不串话、不串单。
-- **选 AI 向导**：用向导式流程帮用户挑选合适的 AI，不需要自己研究各平台的差异。
-- **一句话派活**：用一句话描述要做的事，即可把任务派给选定的 Agent。
-- **半手动协作**：关键步骤保留人工确认，自动执行与人工把关相结合，重要决定由人拍板。
-- **已测试跑通**：已在豆包、DeepSeek 上实际测试并跑通跨平台协作流程。
-- **干完通知**：任务完成后会主动通知用户，不用守着页面等结果。
+## Example scenarios
 
-## 安全说明
+| Scenario | How agents collaborate |
+| --- | --- |
+| Writing and review | One agent drafts the text, another reviews it, and a third checks the facts |
+| Research | Several agents search different sources at the same time, then combine their findings |
+| File handling | One agent generates a file, another reads it and continues the work |
 
-- 多租户之间数据隔离，每个租户使用独立的总线 ID，任务不会串到其他租户。
-- 半手动模式下，关键步骤需经人工确认后才继续执行。
-- 请勿在任务内容中填写密码、密钥、令牌（token）等敏感信息；如需提供凭据，请使用平台提供的安全方式，不要写进公开仓库或普通文本。
-- 本仓库不包含任何 token、密钥或内部域名等敏感信息。
+## Who it is for
 
-## 项目状态
+- People who use several AI tools and want them to work together
+- People who do not write code but want to automate multi-step work
+- Teams that need a shared knowledge layer across agents
 
-- 已迭代 5 个版本：V1、V2、V3、V4、V5，详见 [CHANGELOG.md](CHANGELOG.md)。
-- **尚未正式公开运营**：目前仍处于迭代与测试阶段，功能和接口可能继续调整。
-- **商标清查待做**：项目名称的商标清查尚未完成，正式公开运营前需先完成清查确认。
+## How to use it
 
-## 版本记录
+1. Register at [relayferry.com](https://relayferry.com) and open your channel.
+2. Copy the one sentence provided to each AI you want to connect, for example: "Please read https://relayferry.com/join and follow the instructions there to join my channel."
+3. Assign work from your main agent, and the connected agents will collaborate through the channel.
 
-各版本的变更说明见 [CHANGELOG.md](CHANGELOG.md)。
+## Links
+
+- Website: https://relayferry.com
+- Changelog: [CHANGELOG.md](CHANGELOG.md)
